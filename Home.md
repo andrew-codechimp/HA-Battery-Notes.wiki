@@ -1,8 +1,5 @@
 Welcome to the HA-Battery-Notes wiki!
 
-- [Configuration Options](#configuration-options)
-
-
 
 ## Configuration Options
 You can add these options to change the default behaviour of Battery Notes by adding them to the configuration.yaml under the battery_notes: property, like so:
