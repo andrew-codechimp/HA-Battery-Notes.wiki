@@ -19,7 +19,7 @@ enable_autodiscovery | Boolean | Optional | True | If set to true Will automatic
 show_all_devices | Boolean | Optional | False | If set to true will show all devices in the manual add dropdown, rather than just those with batteries.
 enable_replaced | Boolean | Optional | True | If set to false new devices added to battery notes will have the battery replaced sensor and button disabled.  Any devices you have previously added to Battery Notes you will have to disable these sensors manually, which also means you can enable specific sensors of important ones you want to track.
 
-## Debug logging
+## Debug Logging
 
 To analyse issues on your installation it might be helpful to enable debug logging.
 
