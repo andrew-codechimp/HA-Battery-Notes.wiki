@@ -25,7 +25,7 @@ To analyse issues on your installation it might be helpful to enable debug loggi
 
 You can enable debug logging by going to the Battery Notes integration page. You can use the button below.
 
-[![Open your Home Assistant instance and show Battery Notes.](https://my.home-assistant.io/badges/devices.svg)](https://my.home-assistant.io/redirect/integration/?domain=battery_notes)
+[![Open your Home Assistant instance and show Battery Notes.](https://my.home-assistant.io/badges/integrations.svg)](https://my.home-assistant.io/redirect/integration/?domain=battery_notes)
 
 Next click `Enable debug logging`
 
