@@ -1,8 +1,8 @@
-## Submit Definition via GitHub Issues Form
+# Submit Definition via GitHub Issues Form
 To add a new device via GitHub Issues, fill out [this form](https://github.com/andrew-codechimp/HA-Battery-Notes/issues/new?template=new_device_request.yml&title=[Device]%3A+).
 Upon submission of the issue, GitHub will attempt to make the required code changes automatically.
 
-## Submit Definition via Pull Request
+# Submit Definition via Pull Request
 Fork the repository, add your device details to the JSON document `custom_components/battery_notes/data/library.json`, and then submit a pull request. Do not enable GitHub Actions (disabled by default) as this will mess with the pull request and are unnecessary for a library submission.
 
 * The manufacturer and model should be exactly what is displayed on the Device screen within Home Assistant.
